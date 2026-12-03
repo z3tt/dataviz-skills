@@ -16,7 +16,7 @@ Each skill is a plain `SKILL.md` with YAML frontmatter, following the widely ado
 | **dataviz-workflow** | Project setup & tracking: change-tracking notepad, directory scaffold, and pre-build briefs (technical & theoretical) — no code |
 | **ggplot2-uncharted-drafter** | Internal skill for drafting lessons of the ggplot2 [un]charted course in `.tsx` (house style, components, exercises) |
 | **typography** | Typeface choice with intent: mainstream-avoidance with reasoned exceptions, curated free-font sources, pairing principles, UI/UX type rules — no code |
-| **chart-review** | Post-hoc chart critique: 61-caveat checklist (Data to Viz flashcards), severity-ranked evidence-based fixes — no code. Caveat reference & roast concept from Yan Holtz ([holtzy/dataviz-skills](https://github.com/holtzy/dataviz-skills), MIT) |
+| **chart-review** | Post-hoc chart critique: 61-caveat checklist, severity-ranked evidence-based fixes — no code. Caveat reference & roast concept from Yan Holtz ([holtzy/dataviz-skills](https://github.com/holtzy/dataviz-skills), MIT) |
 
 ## How they fit together
 
