@@ -1,4 +1,6 @@
+# Chart-Review Caveats Checklist
 
+The 61 most common dataviz caveats, collected, curated, and formulated over years by **Yan Holtz** as the [Data to Viz flashcards](https://github.com/holtzy/dataviz-caveat-flashcards). The roast-skill concept and the original caveat reference both come from his `roast-my-chart` skill in [holtzy/dataviz-skills](https://github.com/holtzy/dataviz-skills) (MIT); this condensed adaptation is used here with credit. Go through every caveat; flag only when the chart shows the **Look for** pattern and the **Fine when** exception does not apply.
 ## Misleading charts
 
 ### Do not cut the y-axis
