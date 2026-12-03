@@ -71,7 +71,12 @@ Rules of the write-up:
 
 End by *offering* the fixes; wait for explicit confirmation before touching anything. When confirmed, work non-destructively so the original stays available for before/after comparison:
 
-- **Code**: copy the file (e.g. `plot-reviewed.R`) or work on a new branch/git commit — never overwrite the original in place. Fix following the tool skill (`advanced-ggplot2`, `web-dataviz`, …), re-render, and re-check that flagged caveats are gone.
+- **Code — choose by context, never overwrite the original in place**:
+  - **In-script copy** (default for notebooks, Quarto docs, and untracked scripts): append a clearly labeled block (e.g. `# ---- reviewed after chart review ----`) or duplicate the cell, producing the revised chart below the original. Data, theme, and palette objects stay in scope — no state to reload, no copy to drift, and the before/after renders from one file.
+  - **File copy** (e.g. `plot-reviewed.R`) when the piece is one standalone script and the user prefers separate files.
+  - **Branch/git commit** in git-backed projects — cleanest diff for a PR.
+
+  Fix following the tool skill (`advanced-ggplot2`, `web-dataviz`, …), re-render, and re-check that flagged caveats are gone.
 - **Image only**: describe the fixes, or rebuild the chart as a *new* file from the data — never modify or replace the original image.
 - Present the fixed version next to the original (or the diff), so the improvement is verifiable.
 
