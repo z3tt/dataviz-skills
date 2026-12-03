@@ -48,14 +48,11 @@ For Vibe, point `skill_paths` in `~/.vibe/config.toml` at the cloned repo root i
 
 ## Usage notes
 
-- `dataviz-principles` works in **any** AI tool — it contains no code rules.
-- `advanced-ggplot2` works in any code-capable assistant working in R.
-- `web-dataviz` works in any assistant that can write and ship web code.
-- `interactive-ggiraph` works in any code-capable assistant working in R; export internals (font embedding, size reduction) are covered at best-practice level.
-- `quarto-reporting` needs an assistant that can write Quarto markdown and render documents.
-- `typography` works in any AI tool — choice principles and evaluation passes, no runtime needed.
-- `dataviz-workflow` is tool-agnostic — plain markdown, no code at all.
-- `ggplot2-uncharted-drafter` is only useful with access to the course repo.
+**Works in any AI tool — no code needed** (`— no code` in the table): `dataviz-principles`, `typography`, `dataviz-workflow` — plain markdown; paste into a system prompt or load as context.
+
+**Needs a code-capable assistant**: `advanced-ggplot2` (R), `interactive-ggiraph` (R; export internals at best-practice level), `web-dataviz` (HTML/JS), `quarto-reporting` (Quarto + rendering).
+
+**Restricted**: `ggplot2-uncharted-drafter` — only useful with access to the course repo.
 
 ## Development
 
