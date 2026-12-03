@@ -67,9 +67,13 @@ Rules of the write-up:
 - No flagged caveat? Say so plainly, keep "What works well" and "Couldn't check".
 - One opening line of personality is allowed; everything after it is straight feedback — about the chart, never about its author.
 
-### 5. Offer to fix
+### 5. Offer to fix — never apply unasked
 
-End by offering to apply the fixes. With code shared: fix in place following the tool skill (`advanced-ggplot2`, `web-dataviz`, …), re-render, and re-check that flagged caveats are gone. With an image only: describe the fixes or rebuild the chart from the data.
+End by *offering* the fixes; wait for explicit confirmation before touching anything. When confirmed, work non-destructively so the original stays available for before/after comparison:
+
+- **Code**: copy the file (e.g. `plot-reviewed.R`) or work on a new branch/git commit — never overwrite the original in place. Fix following the tool skill (`advanced-ggplot2`, `web-dataviz`, …), re-render, and re-check that flagged caveats are gone.
+- **Image only**: describe the fixes, or rebuild the chart as a *new* file from the data — never modify or replace the original image.
+- Present the fixed version next to the original (or the diff), so the improvement is verifiable.
 
 ## Verification
 
@@ -77,3 +81,4 @@ End by offering to apply the fixes. With code shared: fix in place following the
 - Every "Fine when" exception was considered before flagging.
 - Severity ordering is correct: misleading findings lead.
 - The review works standalone: a reader who hasn't seen the review process can act on it.
+- Fixes were offered, not applied unasked; originals preserved for comparison.
