@@ -15,13 +15,15 @@ Each skill is a plain `SKILL.md` with YAML frontmatter, following the widely ado
 | **quarto-reporting** | Branded Quarto documents via `_brand.yml`: project setup, brand colors/typography, figures with alt text, cross-references, publishing |
 | **dataviz-workflow** | Project setup & tracking: change-tracking notepad, directory scaffold, and pre-build briefs (technical & theoretical) |
 | **ggplot2-uncharted-drafter** | Internal skill for drafting lessons of the ggplot2 [un]charted course in `.tsx` (house style, components, exercises) |
+| **typography** | Typeface choice with intent: mainstream-avoidance with reasoned exceptions, curated free-font sources (Font Friday, Fontshare, Facetypes, Velvetyne, Future Fonts), pairing principles, UI/UX type rules |
 
 ## How they fit together
 
 The toolkit covers the full lifecycle of a dataviz piece. Typical flows:
 
 - **Static chart/report**: `dataviz-workflow` (brief + notepad) → `dataviz-principles` (design decisions) → `advanced-ggplot2` (implementation) → verification per skill
-- **Branded deliverable**: add `quarto-reporting` (document, brand.yml, publishing) with figures built per `advanced-ggplot2`
+- **Branded deliverable**: add `quarto-reporting` (document, brand.yml, publis
+hing) with figures built per `advanced-ggplot2`
 - **Interactive piece**: `dataviz-principles` → `web-dataviz` (D3/ECharts/Svelte, scrollytelling, deployment) or `interactive-ggiraph` (ggplot2-native tooltips/hover in HTML & embedded widgets)
 - **Course lesson**: `ggplot2-uncharted-drafter` alone (course repo required)
 
@@ -58,6 +60,7 @@ For Vibe, point `skill_paths` in `~/.vibe/config.toml` at the cloned repo root i
 Lint skill frontmatter (inline `name` matching the directory, `description` ≤ 1024 chars, `metadata` present) and stale skill-name references — stdlib only, no dependencies:
 
 ```bash
+
 python3 scripts/check_skills.py
 ```
 
