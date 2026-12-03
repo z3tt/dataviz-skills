@@ -16,6 +16,7 @@ Each skill is a plain `SKILL.md` with YAML frontmatter, following the widely ado
 | **dataviz-workflow** | Project setup & tracking: change-tracking notepad, directory scaffold, and pre-build briefs (technical & theoretical) — no code |
 | **ggplot2-uncharted-drafter** | Internal skill for drafting lessons of the ggplot2 [un]charted course in `.tsx` (house style, components, exercises) |
 | **typography** | Typeface choice with intent: mainstream-avoidance with reasoned exceptions, curated free-font sources, pairing principles, UI/UX type rules — no code |
+| **chart-review** | Post-hoc chart critique: 61-caveat checklist (Data to Viz flashcards), severity-ranked evidence-based fixes — no code |
 
 ## How they fit together
 
@@ -23,6 +24,7 @@ The toolkit covers the full lifecycle of a dataviz piece. Typical flows:
 
 - **Static chart/report**: `dataviz-workflow` (brief + notepad) → `dataviz-principles` (design decisions) → `advanced-ggplot2` (implementation) → verification per skill
 - **Typeface/brand voice**: `typography` (choice: avoid-list, sources, `1Il`/`esca` checks) → applied via the tool skill at hand (`advanced-ggplot2`, `web-dataviz`, `quarto-reporting`)
+- **Critique/audit**: `chart-review` (describe → 61 caveats → severity-ranked findings) → fixes via the tool skill; also pairs with the workflow notepad to record findings and decisions
 - **Branded deliverable**: add `quarto-reporting` (document, brand.yml, publis
 hing) with figures built per `advanced-ggplot2`
 - **Interactive piece**: `dataviz-principles` → `web-dataviz` (D3/ECharts/Svelte, scrollytelling, deployment) or `interactive-ggiraph` (ggplot2-native tooltips/hover in HTML & embedded widgets)
@@ -48,7 +50,7 @@ For Vibe, point `skill_paths` in `~/.vibe/config.toml` at the cloned repo root i
 
 ## Usage notes
 
-**Works in any AI tool — no code needed** (`— no code` in the table): `dataviz-principles`, `typography`, `dataviz-workflow` — plain markdown; paste into a system prompt or load as context.
+**Works in any AI tool — no code needed** (`— no code` in the table): `dataviz-principles`, `typography`, `chart-review`, `dataviz-workflow` — plain markdown; paste into a system prompt or load as context.
 
 **Needs a code-capable assistant**: `advanced-ggplot2` (R), `interactive-ggiraph` (R; export internals at best-practice level), `web-dataviz` (HTML/JS), `quarto-reporting` (Quarto + rendering).
 
