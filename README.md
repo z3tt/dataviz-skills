@@ -22,6 +22,7 @@ Each skill is a plain `SKILL.md` with YAML frontmatter, following the widely ado
 The toolkit covers the full lifecycle of a dataviz piece. Typical flows:
 
 - **Static chart/report**: `dataviz-workflow` (brief + notepad) → `dataviz-principles` (design decisions) → `advanced-ggplot2` (implementation) → verification per skill
+- **Typeface/brand voice**: `typography` (choice: avoid-list, sources, `1Il`/`esca` checks) → applied via the tool skill at hand (`advanced-ggplot2`, `web-dataviz`, `quarto-reporting`)
 - **Branded deliverable**: add `quarto-reporting` (document, brand.yml, publis
 hing) with figures built per `advanced-ggplot2`
 - **Interactive piece**: `dataviz-principles` → `web-dataviz` (D3/ECharts/Svelte, scrollytelling, deployment) or `interactive-ggiraph` (ggplot2-native tooltips/hover in HTML & embedded widgets)
@@ -52,6 +53,7 @@ For Vibe, point `skill_paths` in `~/.vibe/config.toml` at the cloned repo root i
 - `web-dataviz` works in any assistant that can write and ship web code.
 - `interactive-ggiraph` works in any code-capable assistant working in R; export internals (font embedding, size reduction) are covered at best-practice level.
 - `quarto-reporting` needs an assistant that can write Quarto markdown and render documents.
+- `typography` works in any AI tool — choice principles and evaluation passes, no runtime needed.
 - `dataviz-workflow` is tool-agnostic — plain markdown, no code at all.
 - `ggplot2-uncharted-drafter` is only useful with access to the course repo.
 
