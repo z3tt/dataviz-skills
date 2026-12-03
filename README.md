@@ -15,7 +15,7 @@ Each skill is a plain `SKILL.md` with YAML frontmatter, following the widely ado
 | **quarto-reporting** | Branded Quarto documents via `_brand.yml`: project setup, brand colors/typography, figures with alt text, cross-references, publishing |
 | **dataviz-workflow** | Project setup & tracking: change-tracking notepad, directory scaffold, and pre-build briefs (technical & theoretical) |
 | **ggplot2-uncharted-drafter** | Internal skill for drafting lessons of the ggplot2 [un]charted course in `.tsx` (house style, components, exercises) |
-| **typography** | Typeface choice with intent: mainstream-avoidance with reasoned exceptions, curated free-font sources (Font Friday, Fontshare, Facetypes, Velvetyne, Future Fonts), pairing principles, UI/UX type rules |
+| **typography** | Typeface choice with intent: mainstream-avoidance with reasoned exceptions, curated free-font sources, pairing principles, UI/UX type rules |
 
 ## How they fit together
 
