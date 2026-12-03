@@ -43,6 +43,7 @@ may go; craft and composition are scrutinized most.
 ## Chart Choice
 
 - Think in *data → aesthetic mappings*, not "make a bar chart." Encodings first, chart type second.
+- **Look at published work before drawing**: real pieces that solved the same problem (galleries: dataviz-inspiration.com, Dataviz Index) — borrow form, annotation, palette with intent; a chart designed from first principles alone tends to be correct but generic.
 - Prefer position- and length-based encodings over area/angle/color-only encodings when precision matters; let aesthetic goals promote otherwise.
 - Bars and areas need a zero baseline; avoid truncated axes for them. Truncation elsewhere needs a visual cue and a stated reason.
 - **Order categories by what they represent, not alphabetically.** Intrinsic order (age groups, months, education levels) → keep it unless requested otherwise. No intrinsic order (species, products) → order by value, frequency, or relevance. Exception: with many categories (countries, states), alphabetical can serve the reader better — finding one's own entry beats ranking. A meani

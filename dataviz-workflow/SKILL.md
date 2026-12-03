@@ -92,6 +92,8 @@ Written *before* the work starts; the plan the notepad then tracks. Split by typ
 
 Scrollytelling specifics: each step changes exactly one visual state (per web-dataviz) — the brief should list the steps as sentences *before* any code.
 
+**Visual references before drawing** (both brief types): collect 3–5 published pieces that solved the same problem — galleries: dataviz-inspiration.com (450+ published projects, tagged by chart type and technique), Dataviz Index (datavizindex.fr, French, editorial picks). Note per reference what to borrow: form, annotation style, palette, layout. Agents draw correct but generic charts without visual culture — this step is where the piece gets some.
+
 ## Lifecycle
 
 1. **Start**: ask (or infer) the type of work → create notepad; scaffold dir and/or brief as needed.

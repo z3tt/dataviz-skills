@@ -98,6 +98,9 @@ npm i -D d3
 - **Reuse the dataviz-principles skill's rules**: represent-values vs distinguish-groups, title taxonomy (explanatory default), highlight-and-grey, direct labeling over legends, fixed facet scales, honest axes, and its style spectrum (analytical → custom-designed → expressive) — locate the piece first. The web adds: **tooltips, hover states, transitions, and scroll choreography must serve the piece's 
 intent — reveal insight, or deliver delight when the piece is expressive.**
 - **Scales & data**: `d3.scale*` with explicit domains; parse dates with `d3.timeParse`, numbers via `d3.autoType`. Never trust CSV types.
+- **D3 does the math, the framework does the rendering**: use D3's math modules (`d3-scale`, `d3-shape`, `d3-array`, `d3-hierarchy`, `d3-geo`, `d3-force`, `d3-format`); let the DOM layer (vanilla, Svelte, React) own selection and transitions — no `d3.select().append().attr()` chains when a reactive layer is present.
+- **Adapting an online D3 example**: keep its math, rewrite its select/append/attr chain in your rendering layer.
+- **Don't bake margins into the scale range** (`.range([MARGIN.left, width - MARGIN.right])`): compute bounds dimensions and translate once — margin math otherwise leaks into every scale, axis, and shape.
 - **Responsiveness**: charts re-render on resize via `ResizeObserver` on the container (not `window.resize`), or an SVG with `viewBox` + fluid text sizing. Test at 320px, 768px, 1280px.
 - **Tooltips**: position with `getBoundingClientRect`, keep inside viewport, never cover the point, hide on `mouseleave` and `Escape`. Accessible alternative: visible labels where feasible.
 - **Transitions**: 250–750ms, ease (`d3.easeCubicOut` default), respect `prefers-reduced-motion: reduce` → snap instantly.
