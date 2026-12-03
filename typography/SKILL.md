@@ -39,7 +39,7 @@ Font Friday highlights worth trying first (across the spectrum): Guirnalda, Scou
 ## Simple Choice Principles (apply before everything else)
 
 1. **Fit-for-purpose first**: voice of the piece (editorial? technical? playful?) → era and connotation of the typeface (grotesk = modern-neutral, serif = editorial-historic, geometric = progressive, slab = sturdy-industrial).
-2. **Legibility constraints**: x-height and apertures for small sizes and screen; true italics and full weight range when the piece needs them; tabular/monospaced figures for data. **The `1Il` pass**: the typeface must keep `1`, `I`, and `l` (and `0` vs `O`) distinguishable — check for a serifed/barred `1`, a tailed `l`, and a dotted or slashed `0`. Mandatory for client deliverables and any data-heavy context; if the face fails, pick another or fix the context (lining figures, different weight) — never ship ambiguity.
+2. **Legibility constraints**: x-height and apertures for small sizes and screen; true italics and full weight range when the piece needs them; tabular/monospaced figures for data. **The `1Il` pass**: the typeface must keep `1`, `I`, and `l` (and `0` vs `O`) distinguishable — check for a serifed/barred `1`, a tailed `l`, and a dotted or slashed `0`. The lowercase companion is the **`esca` test** (e, s, c, a): open apertures, clean curve junctions, and honest terminals — the four letters that betray a face at small sizes. Mandatory for client deliverables and any data-heavy context; if the face fails, pick another or fix the context (lining figures, different weight) — never ship ambiguity.
 3. **Pair by contrast, not similarity**: one family per role (display vs. body) — contrast via classification, x-height, or weight, never two similar-but-slightly-different faces. A single family with a wide weight range beats a weak pairing.
 4. **Check the license**: embedding terms (web, PDF, app), desktop vs. webfont rights, redistribution. Bought/foundry fonts need their terms checked before export.
 5. **Test in the real context**: at final size, on the real background, with the real text — never from a specimen sheet alone.
@@ -64,7 +64,7 @@ Font Friday highlights worth trying first (across the spectrum): Guirnalda, Scou
 ## Verification
 
 - Renders at final size, real text, real background — spec sheets lie.
-- **`1Il` + `0O` pass** on the real text: type `1Il 0O` (and `1lI` in running sentences) at final size in the actual weight; confirm instant distinguishability — for client work this is non-negotiable.
+- **`1Il` + `0O` + `esca` pass** on the real text: type `1Il 0O esca` (and `1lI` in running sentences) at final size in the actual weight; confirm instant distinguishability (`1Il 0O`) and open, legible apertures (`esca`) — for client work this is non-negotiable.
 - Fallback stack exercised (`font-display: swap`, system fallback doesn't shift layout).
 - All weights/styles actually load (missing italics silently synthesize).
 - License verified for the delivery channel (web embedding, PDF export, app).
