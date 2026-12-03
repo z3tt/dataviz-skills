@@ -150,7 +150,9 @@ steps.forEach(s => observer.observe(s));
 
 ## Getting It Online
 
-- **GitHub Pages** (zero-cost default): repo → Settings → Pages → deploy from `main` `/root` (or `/docs`). Single-file pieces: just push. Custom domain + HTTPS via the same panel.
+**Deploy only when explicitly asked.** Publishing (GitHub Pages, Netlify, Vercel, custom domain) puts work publicly online — never deploy or connect a platform on your own initiative; confirm the target with the user first. Until then, deliver the finished files locally or in the repo.
+
+- **GitHub Pages** (zero-cost default): repo → Settings → Pages → deploy from `main` `/root` (or `/docs`). Single-file pieces: commit to the repo and deploy from there (when publishing was requested). Custom domain + HTTPS via the same panel.
 - **Netlify/Vercel** when you need preview deploys per branch or Svelte builds: connect repo, build command `npm run build`, publish `dist/`.
 - **Embedding elsewhere**: standalone file = `<iframe src="https://…/chart.html" title="…" loading="lazy" style="width:100%;border:0"></iframe>`; size the iframe responsively (aspect-ratio wrapper). PostMessage for iframe↔host height communication; **avoid** `document.write`-era embeds.
 - Relative paths everywhere (`./data.csv`), lowercase filenames, no spaces — survives any host.
