@@ -71,12 +71,12 @@ Rules of the write-up:
 
 End by *offering* the fixes; wait for explicit confirmation before touching anything. When confirmed, work non-destructively so the original stays available for before/after comparison:
 
-- **Code — choose by context, never overwrite the original in place**:
-  - **In-script copy** (default for notebooks, Quarto docs, and untracked scripts): append a clearly labeled block (e.g. `# ---- reviewed after chart review ----`) or duplicate the cell, producing the revised chart below the original. Data, theme, and palette objects stay in scope — no state to reload, no copy to drift, and the before/after renders from one file.
-  - **File copy** (e.g. `plot-reviewed.R`) when the piece is one standalone script and the user prefers separate files.
-  - **Branch/git commit** in git-backed projects — cleanest diff for a PR.
+- **Code — decide in this order:**
+  1. **Simple, self-contained chart** (a script, notebook, or qmd producing one or few static charts)? → **In-script copy**: append a labeled chunk/section (e.g. `# ---- reviewed after chart review ----`) producing the revised chart below the original, reusing data/theme state — it may build on the original objects. No separate file, no copy to drift.
+  2. **Complex or live artifact** (scrollytelling piece, dashboard, webpage, multi-file build that runs or will run soon)? → **Fix in place** on the real files — never a duplicate artifact next to something live. The safety snapshot comes from version control (step 3), not from a copy.
+  3. **Safety snapshot, either path**: if the project uses git, commit (or branch) the current state first — the diff/PR is the before/after trail. If not under version control, copy the affected file(s) once, say so, then fix in place. In-script copies under git still get committed: version control wraps all of it.
 
-  Fix following the tool skill (`advanced-ggplot2`, `web-dataviz`, …), re-render, and re-check that flagged caveats are gone.
+Fix following the tool skill (`advanced-ggplot2`, `web-dataviz`, …), re-render, and re-check that flagged caveats are gone.
 - **Image only**: describe the fixes, or rebuild the chart as a *new* file from the data — never modify or replace the original image.
 - Present the fixed version next to the original (or the diff), so the improvement is verifiable.
 
