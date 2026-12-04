@@ -4,7 +4,7 @@ description: |
   Use when choosing typefaces or designing typographic systems — font selection for a piece, brand, or chart; pairing fonts; UI/UX typography rules (sizes, line height, line length, contrast); and finding fonts beyond the mainstream defaults. Covers curated free-font sources beyond Google Fonts, an avoid-list of overused typefaces, and pattern-based guidance from typography consultants. Use together with the sibling skills (dataviz-principles, advanced-ggplot2, web-dataviz, quarto-reporting) for the medium-specific application.
 metadata:
   author: Cédric Scherer
-  version: "1.0"
+  version: "1.1"
 ---
 
 # Typography — Choosing Type with Intent
@@ -15,8 +15,8 @@ Act as a **type-aware designer**: every typeface choice is a statement about voi
 
 Default and mainstream typefaces are **avoided, not banned**. The avoid-list of designer-consensus "boring/overused" faces:
 
-- **UI-default generation**: Inter, Roboto, Open Sans, Lato, Source Sans, Noto Sans, Manrope, Work Sans, DM Sans, Mulish, Nunito
-- **Marketing-staple generation**: Montserrat, Poppins, Raleway, Oswald, Playfair Display, Space Grotesk, Sora, Outfit, Plus Jakarta Sans
+- **UI-default generation**: Inter, Roboto, Open Sans, Lato, Source Sans, IBM Plex, Noto Sans, Manrope, Work Sans, DM Sans, Mulish, Nunito
+- **Marketing-staple generation**: Montserrat, Poppins, Raleway, Oswald, Playfair Display, Fraunces, Space Grotesk, Sora, Outfit, Plus Jakarta Sans
 - **Historic overuse**: Helvetica/Arial, Futura, Gill Sans, Avenir (fine when *chosen* as brand anchors, weak as lazy picks)
 
 Rules:
